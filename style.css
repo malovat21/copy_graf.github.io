@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0d0f14;
+    color: #fff;
+}
+
+/* Шапка */
+.header {
+    text-align: center;
+    padding: 40px 0;
+    background: linear-gradient(135deg, #111827, #0d0f14);
+    border-bottom: 1px solid #1f2937;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+}
+
+.logo span {
+    color: #35d16f;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: #9ca3af;
+    letter-spacing: 0.2em;
+    font-size: 14px;
+}
+
+/* Hero-блок (главная) */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1f2937, #0d0f14);
+    border-bottom: 1px solid #1f2937;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    animation: fadeIn 1s ease;
+}
+
+.hero p {
+    color: #9ca3af;
+    font-size: 20px;
+    animation: fadeIn 1.4s ease;
+}
+
+/* Анимация */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Карточки услуг на главной */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.service-card {
+    background: linear-gradient(145deg, #1f2937, #111827);
+    border-radius: 18px;
+    width: 260px;
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #2d3a45;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    background: #35d16f;
+    color: #0f1115;
+    border-color: #35d16f;
+}
+
+.service-card a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+    animation: fadeIn 0.8s ease;
+}
+
+/* Общий блок секций на внутренних страницах */
+.section {
+    padding: 40px 20px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+    color: #e5e7eb;
+}
+
+/* Карточки прайса */
+.price-card {
+    background: #151820;
+    border: 1px solid rgba(255,255,255,0.06);
+    border-left: 6px solid var(--accent);
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    transition: 0.25s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-4px);
+    background: #1b1f27;
+}
+
+.price-card .label {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.price-card .price {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.price-card .price::after {
+    content: " ₽";
+}
+
+/* Пастельные акценты категорий */
+.accent-print { --accent: #8be4a2; }      /* Печать */
+.accent-photo { --accent: #9fd8ff; }      /* Фото */
+.accent-bind { --accent: #d3b4ff; }       /* Переплёт */
+.accent-business { --accent: #ffc9a3; }   /* Визитки */
+.accent-albums { --accent: #a7c8ff; }     /* Альбомы */
+.accent-scan { --accent: #a8f0e0; }       /* Сканирование */
+.accent-laminate { --accent: #ffe9a3; }   /* Ламинирование */
+
+/* Кнопка "назад" */
+.back {
+    display: inline-block;
+    margin: 20px 20px 40px;
+    color: #35d16f;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Футер */
+.footer {
+    background: linear-gradient(135deg, #111827, #0d0f14);
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #1f2937;
+    margin-top: 30px;
+}
+
+.footer-item {
+    margin: 6px 0;
+    color: #9ca3af;
+    font-size: 16px;
+}
